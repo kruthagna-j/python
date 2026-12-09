@@ -8,3 +8,4 @@
 - 2026-12-06: No new commits were found today; no practice topics were recorded.
 - 2026-12-07: No new commits were found today; no practice topics were recorded.
 - 2026-12-08: No new commits were found today; no practice topics were recorded.
+- 2026-12-09: Practiced BASICS: data types, variable naming rules, and arithmetic, assignment, and comparison operators.
