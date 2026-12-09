@@ -12,3 +12,6 @@ print(type(d))
 
 d = "True"
 print(type(d))
+
+d = none
+print(type(d))
