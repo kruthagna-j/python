@@ -12,3 +12,4 @@
 - 2026-12-10: No new commits were found today; no practice topics were recorded.
 - 2026-12-11: No new commits were found today; no practice topics were recorded.
 - 2026-12-12: No new commits were found today; no practice topics were recorded.
+- 2026-12-13: Practiced BASICS: strings (8_string.py scaffold; the file is empty, so no output is produced).
