@@ -10,8 +10,9 @@
 - 2026-12-08: No new commits were found today; no practice topics were recorded.
 - 2026-12-09: Practiced BASICS: data types, variable naming rules, and arithmetic, assignment, and comparison operators.
 - 2026-12-10: No new commits were found today; no practice topics were recorded.
-- 2026-12-11: No new commits were found today; no practice topics were recorded.
-- 2026-12-12: No new commits were found today; no practice topics were recorded.
+- 2026-12-11: No new commits were found today; no practice topics wwere recorded.
+- 2026-12-12: No new commits were found today; no practice topics ere recorded.
 - 2026-12-13: Practiced BASICS: strings (8_string.py scaffold; the file is empty, so no output is produced).
 - 2026-12-14: No new commits were found today; no practice topics were recorded.
 - 2026-12-15: No new commits were found today; no practice topics were recorded.
+- 2026-12-16: No new commits were found today; no practice topics were recorded.
